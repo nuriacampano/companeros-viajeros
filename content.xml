@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509123014LFAQ5K</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509123014CISPR9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>COMPAÑEROS VIAJEROS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778318620700</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moy4zpil-anwmghq7z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy4zpil-anwmghq7z</odePageId>
+      <odeBlockId>block-1778174145803-ehyzkglh0</odeBlockId>
+      <blockName>Introducción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpil-anwmghq7z</odePageId>
+          <odeBlockId>block-1778174145803-ehyzkglh0</odeBlockId>
+          <odeIdeviceId>idevice-1778174145801-cogvkmrlg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Estáis preparados para convertiros en auténticos exploradores del mundo?</p>
+<p>Durante las próximas sesiones trabajaréis en equipo para diseñar vuestro propio viaje. Tendréis que investigar diferentes destinos, buscar información importante, organizar rutas, calcular presupuestos y crear una presentación final para compartir vuestra propuesta con la clase.</p>
+<p>A lo largo de este proyecto aprenderemos a utilizar herramientas digitales de forma responsable, a seleccionar información fiable y a trabajar cooperativamente para superar diferentes retos.</p>
+<p>El objetivo no es solo aprender sobre viajes y lugares del mundo, sino también desarrollar habilidades que nos ayuden a desenvolvernos de forma autónoma, crítica y creativa en entornos digitales.</p>
+<p>¡El futuro necesita grandes viajeros y viajeras como vosotros!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174145801-cogvkmrlg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Estáis preparados para convertiros en auténticos exploradores del mundo?</p>\n<p>Durante las próximas sesiones trabajaréis en equipo para diseñar vuestro propio viaje. Tendréis que investigar diferentes destinos, buscar información importante, organizar rutas, calcular presupuestos y crear una presentación final para compartir vuestra propuesta con la clase.</p>\n<p>A lo largo de este proyecto aprenderemos a utilizar herramientas digitales de forma responsable, a seleccionar información fiable y a trabajar cooperativamente para superar diferentes retos.</p>\n<p>El objetivo no es solo aprender sobre viajes y lugares del mundo, sino también desarrollar habilidades que nos ayuden a desenvolvernos de forma autónoma, crítica y creativa en entornos digitales.</p>\n<p>¡El futuro necesita grandes viajeros y viajeras como vosotros!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy4zpip-zbsxdrtfw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada y presentación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada y presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada y presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy4zpip-zbsxdrtfw</odePageId>
+      <odeBlockId>block-1778174215562-fetp6c5ct</odeBlockId>
+      <blockName>Portada</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpip-zbsxdrtfw</odePageId>
+          <odeBlockId>block-1778174215562-fetp6c5ct</odeBlockId>
+          <odeIdeviceId>idevice-1778174215560-wasaalet1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/Copia de  Tarea 8. Diana de Autoevaluación.png" title="Portada Sda" width="1366" height="1932" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <a href="Portada Sda" class="title" target="_blank" rel="noopener"><em>Portada Sda</em></a> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174215560-wasaalet1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/Copia de  Tarea 8. Diana de Autoevaluación.png\" title=\"Portada Sda\" width=\"1366\" height=\"1932\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <a href=\"Portada Sda\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Portada Sda</em></a> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moy4zpip-zbsxdrtfw</odePageId>
+      <odeBlockId>block-1778174289666-ji5dz3jm6</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpip-zbsxdrtfw</odePageId>
+          <odeBlockId>block-1778174289666-ji5dz3jm6</odeBlockId>
+          <odeIdeviceId>idevice-1778174289664-kbzg203rz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Estáis preparados para convertiros en auténticos exploradores del mundo?</p>
+<p>Durante las próximas sesiones trabajaréis en equipo para diseñar vuestro propio viaje. Tendréis que investigar diferentes destinos, buscar información importante, organizar rutas, calcular presupuestos y crear una presentación final para compartir vuestra propuesta con la clase.</p>
+<p>A lo largo de este proyecto aprenderemos a utilizar herramientas digitales de forma responsable, a seleccionar información fiable y a trabajar cooperativamente para superar diferentes retos.</p>
+<p>El objetivo no es solo aprender sobre viajes y lugares del mundo, sino también desarrollar habilidades que nos ayuden a desenvolvernos de forma autónoma, crítica y creativa en entornos digitales.</p>
+<p>¡El futuro necesita grandes viajeros y viajeras como vosotr@s!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174289664-kbzg203rz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Estáis preparados para convertiros en auténticos exploradores del mundo?</p>\n<p>Durante las próximas sesiones trabajaréis en equipo para diseñar vuestro propio viaje. Tendréis que investigar diferentes destinos, buscar información importante, organizar rutas, calcular presupuestos y crear una presentación final para compartir vuestra propuesta con la clase.</p>\n<p>A lo largo de este proyecto aprenderemos a utilizar herramientas digitales de forma responsable, a seleccionar información fiable y a trabajar cooperativamente para superar diferentes retos.</p>\n<p>El objetivo no es solo aprender sobre viajes y lugares del mundo, sino también desarrollar habilidades que nos ayuden a desenvolvernos de forma autónoma, crítica y creativa en entornos digitales.</p>\n<p>¡El futuro necesita grandes viajeros y viajeras como vosotr@s!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy4zpir-in8xtntcw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy4zpir-in8xtntcw</odePageId>
+      <odeBlockId>block-1778174325018-59cbbnki2</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpir-in8xtntcw</odePageId>
+          <odeBlockId>block-1778174325018-59cbbnki2</odeBlockId>
+          <odeIdeviceId>idevice-1778174325016-vgjq6ttip</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La Situación de Aprendizaje <strong>“Compañeros Viajeros: diseñando nuestro propio viaje” </strong>está dirigida al alumnado de <strong>5º de Educación Primaria</strong> y se desarrollará durante dos semanas y media, concretamente del 6 al 30 de abril de 2026 integrando las áreas de Conocimiento del Medio, Lengua Castellana y Literatura y Matemáticas.</p>
+<p>Su principal objetivo es desarrollar la competencia digital y la autonomía del alumnado a través de la planificación de un viaje. Para ello, los niños y niñas trabajarán en equipo investigando diferentes destinos, seleccionando información relevante, organizando itinerarios, gestionando un presupuesto básico y elaborando un producto digital final.</p>
+<p>Esta propuesta surge tras detectar dificultades en el alumnado relacionadas con la búsqueda, selección y organización de la información en entornos digitales. Aunque las tecnologías aumentan la motivación, en muchas ocasiones el alumnado presenta dependencia del docente o dificultades para identificar información fiable y útil.</p>
+<p>Por ello, la SdA incorpora recursos digitales previamente seleccionados, pautas claras, ejemplos guiados y estrategias de trabajo cooperativo que favorecen el aprendizaje progresivo y el uso responsable de la tecnología.</p>
+<p>Además, esta propuesta se fundamenta en la normativa educativa vigente (LOMLOE y currículo andaluz), promoviendo el aprendizaje competencial, el desarrollo de la competencia digital y el trabajo cooperativo. También se relaciona con los ODS 4 (Educación de calidad), ODS 11 (Ciudades y comunidades sostenibles) y ODS 13 (Acción por el clima), fomentando formas de viaje más responsables y sostenibles.</p>
+<p>En definitiva, se trata de una propuesta práctica y motivadora que busca que el alumnado aprenda a desenvolverse de forma crítica, autónoma y responsable en entornos digitales, utilizando el viaje como contexto cercano y significativo para su aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174325016-vgjq6ttip","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La Situación de Aprendizaje <strong>“Compañeros Viajeros: diseñando nuestro propio viaje” </strong>está dirigida al alumnado de <strong>5º de Educación Primaria</strong> y se desarrollará durante dos semanas y media, concretamente del 6 al 30 de abril de 2026 integrando las áreas de Conocimiento del Medio, Lengua Castellana y Literatura y Matemáticas.</p>\n<p>Su principal objetivo es desarrollar la competencia digital y la autonomía del alumnado a través de la planificación de un viaje. Para ello, los niños y niñas trabajarán en equipo investigando diferentes destinos, seleccionando información relevante, organizando itinerarios, gestionando un presupuesto básico y elaborando un producto digital final.</p>\n<p>Esta propuesta surge tras detectar dificultades en el alumnado relacionadas con la búsqueda, selección y organización de la información en entornos digitales. Aunque las tecnologías aumentan la motivación, en muchas ocasiones el alumnado presenta dependencia del docente o dificultades para identificar información fiable y útil.</p>\n<p>Por ello, la SdA incorpora recursos digitales previamente seleccionados, pautas claras, ejemplos guiados y estrategias de trabajo cooperativo que favorecen el aprendizaje progresivo y el uso responsable de la tecnología.</p>\n<p>Además, esta propuesta se fundamenta en la normativa educativa vigente (LOMLOE y currículo andaluz), promoviendo el aprendizaje competencial, el desarrollo de la competencia digital y el trabajo cooperativo. También se relaciona con los ODS 4 (Educación de calidad), ODS 11 (Ciudades y comunidades sostenibles) y ODS 13 (Acción por el clima), fomentando formas de viaje más responsables y sostenibles.</p>\n<p>En definitiva, se trata de una propuesta práctica y motivadora que busca que el alumnado aprenda a desenvolverse de forma crítica, autónoma y responsable en entornos digitales, utilizando el viaje como contexto cercano y significativo para su aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moy4zpis-6o7kecq08</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moy4zpis-6o7kecq08</odePageId>
+      <odeBlockId>block-1778174456266-mnz5vot76</odeBlockId>
+      <blockName>Póster</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpis-6o7kecq08</odePageId>
+          <odeBlockId>block-1778174456266-mnz5vot76</odeBlockId>
+          <odeIdeviceId>idevice-1778174456264-7h503nabg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/Copia de Portada SdA (Curso CDD B2).png" title="Póster presentación producto final" width="1366" height="1932" alt="Póster presentación producto final" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <span class="title"><em>Póster presentación producto final</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174456264-7h503nabg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/Copia de Portada SdA (Curso CDD B2).png\" title=\"Póster presentación producto final\" width=\"1366\" height=\"1932\" alt=\"Póster presentación producto final\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <span class=\"title\"><em>Póster presentación producto final</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moy4zpis-6o7kecq08</odePageId>
+      <odeBlockId>block-1778174385769-uifnv4vmz</odeBlockId>
+      <blockName>Nuestro producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moy4zpis-6o7kecq08</odePageId>
+          <odeBlockId>block-1778174385769-uifnv4vmz</odeBlockId>
+          <odeIdeviceId>idevice-1778174385768-q6xusyukd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nos convertiremos en auténticos compañeros viajeros para diseñar nuestro propio viaje alrededor del mundo.</p>
+<p>En equipos, crearemos una presentación, folleto o guía digital utilizando herramientas como <strong>Canva </strong>o <strong>Genially</strong>.</p>
+<p>¿Qué incluirá nuestro producto final?</p>
+<ul>
+<li>El destino elegido.</li>
+<li>Medios de transporte.</li>
+<li>Un itinerario organizado por días.</li>
+<li>Monumentos y lugares importantes.</li>
+<li>Actividades y curiosidades culturales.</li>
+<li>Un presupuesto básico del viaje.</li>
+<li>Imágenes y mapas del recorrido.<br /></li>
+</ul>
+<p>Además, aprenderemos a:</p>
+<ul style="list-style-type: circle;">
+<li>Buscar información fiable en internet.</li>
+<li>Seleccionar solo la información importante.</li>
+<li>Organizar nuestras ideas.</li>
+<li>Trabajar en equipo.</li>
+<li>Utilizar herramientas digitales de forma responsable.<br /></li>
+</ul>
+<p>Finalmente, cada grupo presentará su viaje al resto de la clase, convirtiéndose en auténticas agencias de viajes y explicando por qué recomiendan su destino.</p>
+<p>¡Prepárate para hacer las maletas y comenzar esta aventura!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174385768-q6xusyukd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nos convertiremos en auténticos compañeros viajeros para diseñar nuestro propio viaje alrededor del mundo.</p>\n<p>En equipos, crearemos una presentación, folleto o guía digital utilizando herramientas como <strong>Canva </strong>o <strong>Genially</strong>.</p>\n<p>¿Qué incluirá nuestro producto final?</p>\n<ul>\n<li>El destino elegido.</li>\n<li>Medios de transporte.</li>\n<li>Un itinerario organizado por días.</li>\n<li>Monumentos y lugares importantes.</li>\n<li>Actividades y curiosidades culturales.</li>\n<li>Un presupuesto básico del viaje.</li>\n<li>Imágenes y mapas del recorrido.<br /></li>\n</ul>\n<p>Además, aprenderemos a:</p>\n<ul style=\"list-style-type: circle;\">\n<li>Buscar información fiable en internet.</li>\n<li>Seleccionar solo la información importante.</li>\n<li>Organizar nuestras ideas.</li>\n<li>Trabajar en equipo.</li>\n<li>Utilizar herramientas digitales de forma responsable.<br /></li>\n</ul>\n<p>Finalmente, cada grupo presentará su viaje al resto de la clase, convirtiéndose en auténticas agencias de viajes y explicando por qué recomiendan su destino.</p>\n<p>¡Prepárate para hacer las maletas y comenzar esta aventura!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778318955770-hf4porw8t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y seguridad</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778318955770-hf4porw8t</odePageId>
+      <odeBlockId>block-1778319281885-c0uuoesir</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778318955770-hf4porw8t</odePageId>
+          <odeBlockId>block-1778319281885-c0uuoesir</odeBlockId>
+          <odeIdeviceId>idevice-1778319281884-g6ri2fy0s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de comenzar a trabajar con nuestros dispositivos digitales debemos saber cómo hacer un <em><strong>uso seguro</strong></em> de Internet. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319281884-g6ri2fy0s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de comenzar a trabajar con nuestros dispositivos digitales debemos saber cómo hacer un <em><strong>uso seguro</strong></em> de Internet. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778318955770-hf4porw8t</odePageId>
+      <odeBlockId>block-1778318961109-m1dzg1mux</odeBlockId>
+      <blockName>Infografía</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778318955770-hf4porw8t</odePageId>
+          <odeBlockId>block-1778318961109-m1dzg1mux</odeBlockId>
+          <odeIdeviceId>idevice-1778318961107-gfmjb57zy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 800px;"><img src="{{context_path}}/content/resources/Infografía.png" title="Curso CDD B2 - 2.3.Licencias y seguridad" width="800" height="2000" alt="Curso CDD B2 - 2.3.Licencias y seguridad" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <span class="title"><em>Curso CDD B2 - 2.3.Licencias y seguridad</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778318961107-gfmjb57zy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 800px;\"><img src=\"{{context_path}}/content/resources/Infografía.png\" title=\"Curso CDD B2 - 2.3.Licencias y seguridad\" width=\"800\" height=\"2000\" alt=\"Curso CDD B2 - 2.3.Licencias y seguridad\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <span class=\"title\"><em>Curso CDD B2 - 2.3.Licencias y seguridad</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778319399152-20sll64w9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización del proyecto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778319399152-20sll64w9</odePageId>
+      <odeBlockId>block-1778319403021-qf9lbhzpv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778319399152-20sll64w9</odePageId>
+          <odeBlockId>block-1778319403021-qf9lbhzpv</odeBlockId>
+          <odeIdeviceId>idevice-1778319403019-nl04r4n5w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estas son las distintas actividades y misiones que tendremos que superar para convertirnos en auténticos compañeros viajeros.</p>
+<p>A lo largo del proyecto trabajaremos en equipo para investigar destinos, organizar rutas, calcular presupuestos y crear nuestro propio viaje utilizando herramientas digitales de forma responsable y creativa. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319403019-nl04r4n5w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estas son las distintas actividades y misiones que tendremos que superar para convertirnos en auténticos compañeros viajeros.</p>\n<p>A lo largo del proyecto trabajaremos en equipo para investigar destinos, organizar rutas, calcular presupuestos y crear nuestro propio viaje utilizando herramientas digitales de forma responsable y creativa. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778319399152-20sll64w9</odePageId>
+      <odeBlockId>block-1778319492741-q7btteg5v</odeBlockId>
+      <blockName>Así organizamos nuestro proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778319399152-20sll64w9</odePageId>
+          <odeBlockId>block-1778319492741-q7btteg5v</odeBlockId>
+          <odeIdeviceId>idevice-1778319492739-rdldgbny2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/Nuria Tarea 7. Mapa mental para la organización .png" title="Mapa Conceptual" width="1366" height="768" alt="Mapa Conceptual" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <span class="title"><em>Mapa Conceptual - Línea temporal para la organización</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319492739-rdldgbny2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/Nuria Tarea 7. Mapa mental para la organización .png\" title=\"Mapa Conceptual\" width=\"1366\" height=\"768\" alt=\"Mapa Conceptual\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <span class=\"title\"><em>Mapa Conceptual - Línea temporal para la organización</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778319711572-n9t52aqcj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778319764782-pioxxnm8m</odePageId>
+  <odeParentPageId>page-1778319711572-n9t52aqcj</odeParentPageId>
+  <pageName>Relación de las tareas con los criterios de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación de las tareas con los criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Relación de las tareas con los criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778319764782-pioxxnm8m</odePageId>
+      <odeBlockId>block-1778319839796-kder0z9h3</odeBlockId>
+      <blockName>Propuesta de tareas asociadas con criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778319764782-pioxxnm8m</odePageId>
+          <odeBlockId>block-1778319839796-kder0z9h3</odeBlockId>
+          <odeIdeviceId>idevice-1778319839795-bg6pdlo4a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="{{context_path}}/content/resources/Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf" title="Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf" target="_blank" rel="noopener">{{context_path}}/content/resources/Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319839795-bg6pdlo4a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"{{context_path}}/content/resources/Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf\" title=\"Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf\" target=\"_blank\" rel=\"noopener\">{{context_path}}/content/resources/Tarea 6.1. Asociamos tareas a Criterios de evaluación.pdf</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778319994565-ppivv902m</odePageId>
+  <odeParentPageId>page-1778319711572-n9t52aqcj</odeParentPageId>
+  <pageName>Herramienta de curación de contenido (profesorado)</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramienta de curación de contenido (profesorado)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778319994565-ppivv902m</odePageId>
+      <odeBlockId>block-1778320226016-vmtorg0j2</odeBlockId>
+      <blockName>Symbaloo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778319994565-ppivv902m</odePageId>
+          <odeBlockId>block-1778320226016-vmtorg0j2</odeBlockId>
+          <odeIdeviceId>idevice-1778320226012-6nr034409</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1047px;"><img src="{{context_path}}/content/resources/symbaloo.jpg" title="Symbaloo" width="1047" height="517" alt="Symbaloo" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <a href="https://www.symbaloo.com/shared/AAAAAdpMLlgAA41-5EWO8Q==" class="title" target="_blank" rel="noopener"><em>Symbaloo</em></a> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778320226012-6nr034409","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1047px;\"><img src=\"{{context_path}}/content/resources/symbaloo.jpg\" title=\"Symbaloo\" width=\"1047\" height=\"517\" alt=\"Symbaloo\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <a href=\"https://www.symbaloo.com/shared/AAAAAdpMLlgAA41-5EWO8Q==\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Symbaloo</em></a> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778320370244-1tu9820mm</odePageId>
+  <odeParentPageId>page-1778319711572-n9t52aqcj</odeParentPageId>
+  <pageName>Materiales para el alumnado (actividades)</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Materiales para el alumnado (actividades)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778320370244-1tu9820mm</odePageId>
+      <odeBlockId>block-1778320594630-9is1pff4k</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778320370244-1tu9820mm</odePageId>
+          <odeBlockId>block-1778320594630-9is1pff4k</odeBlockId>
+          <odeIdeviceId>idevice-1778320594627-sfii8br9e</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/nuuriiaace99/companeros-viajeros-recursos-para-disenar-nuestro-viaje-b99a88if16nwlm30" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778320370244-1tu9820mm</odePageId>
+      <odeBlockId>block-1778320806725-d8jil2rd5</odeBlockId>
+      <blockName>Padlet: herramienta de curación de contenido para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778320370244-1tu9820mm</odePageId>
+          <odeBlockId>block-1778320806725-d8jil2rd5</odeBlockId>
+          <odeIdeviceId>idevice-1778320806722-d3h33bjev</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos dirigidos al alumnado de 5º de Primaria con páginas web, mapas, vídeos y herramientas digitales para investigar destinos, organizar itinerarios, calcular presupuestos y diseñar su propio viaje de forma creativa y responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778320806722-d3h33bjev","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos dirigidos al alumnado de 5º de Primaria con páginas web, mapas, vídeos y herramientas digitales para investigar destinos, organizar itinerarios, calcular presupuestos y diseñar su propio viaje de forma creativa y responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+      <odeBlockId>block-1778320870285-38knyiuo4</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+          <odeBlockId>block-1778320870285-38knyiuo4</odeBlockId>
+          <odeIdeviceId>idevice-1778320870283-f5waujjhw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estos son los instrumentos de evaluación de la Situación de Aprendizaje “Compañeros Viajeros: diseñando nuestro propio viaje”. </p>
+<p>A través de ellos podremos valorar el trabajo realizado, la participación, el uso responsable de las herramientas digitales y todo lo aprendido.<br /> <br /> <br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778320870283-f5waujjhw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estos son los instrumentos de evaluación de la Situación de Aprendizaje “Compañeros Viajeros: diseñando nuestro propio viaje”. </p>\n<p>A través de ellos podremos valorar el trabajo realizado, la participación, el uso responsable de las herramientas digitales y todo lo aprendido.<br /> <br /> <br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+      <odeBlockId>block-1778320950941-p5jjm86cn</odeBlockId>
+      <blockName>Instrumento de evaluación 1 (Lista de cotejo)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+          <odeBlockId>block-1778320950941-p5jjm86cn</odeBlockId>
+          <odeIdeviceId>idevice-1778320950939-0fx2tg40n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1024px;"><img src="{{context_path}}/content/resources/Tarea 8. Lista de cotejo.png" title="Instrumento de evaluación 1" width="1024" height="768" alt="Lista de cotejo (instrumento de evaluación 1)" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <a href="https://canva.link/j86fsw48zxlmz27" class="title" target="_blank" rel="noopener"><em>https://canva.link/j86fsw48zxlmz27</em></a> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778320950939-0fx2tg40n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1024px;\"><img src=\"{{context_path}}/content/resources/Tarea 8. Lista de cotejo.png\" title=\"Instrumento de evaluación 1\" width=\"1024\" height=\"768\" alt=\"Lista de cotejo (instrumento de evaluación 1)\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <a href=\"https://canva.link/j86fsw48zxlmz27\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>https://canva.link/j86fsw48zxlmz27</em></a> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+      <odeBlockId>block-1778321209654-z7y5qel4z</odeBlockId>
+      <blockName>Instrumento de evaluación 2 (Diana de autoevaluación)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778320857034-fv8yvi87n</odePageId>
+          <odeBlockId>block-1778321209654-z7y5qel4z</odeBlockId>
+          <odeIdeviceId>idevice-1778321209651-1yh8okohw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/_Tarea 8. Diana de Autoevaluación.png" title="Diana de autoevaluación" width="1366" height="1932" alt="Diana de autoevaluación" />
+<figcaption class="figcaption"><span class="author">Nuria Campano Estrada</span>. <a href="https://canva.link/he8dpea9m86g3l4" class="title" target="_blank" rel="noopener"><em>https://canva.link/he8dpea9m86g3l4</em></a> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778321209651-1yh8okohw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/_Tarea 8. Diana de Autoevaluación.png\" title=\"Diana de autoevaluación\" width=\"1366\" height=\"1932\" alt=\"Diana de autoevaluación\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Campano Estrada</span>. <a href=\"https://canva.link/he8dpea9m86g3l4\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>https://canva.link/he8dpea9m86g3l4</em></a> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778321454445-pk3sxz8qt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778321454445-pk3sxz8qt</odePageId>
+      <odeBlockId>block-1778322023752-6pl9difyh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778321454445-pk3sxz8qt</odePageId>
+          <odeBlockId>block-1778322023752-6pl9difyh</odeBlockId>
+          <odeIdeviceId>idevice-1778322023750-bdo2cb6iv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría: </strong>Nuria Campano Estrada</p>
+<p><strong>Descripción:</strong> La Situación de Aprendizaje “Compañeros Viajeros: diseñando nuestro propio viaje”, dirigida al alumnado de 5º de Educación Primaria, integra las áreas de Conocimiento del Medio, Lengua Castellana y Literatura y Matemáticas. Su objetivo principal es desarrollar la competencia digital, la autonomía y el trabajo cooperativo a través de la planificación de un viaje, favoreciendo la búsqueda, selección y organización responsable de la información en entornos digitales.</p>
+<p><strong>Licencia de uso:</strong> Creative Commons Reconocimiento - Compartir Igual 4.0 (CC BY-SA 4.0).</p>
+<p><strong title="">Enlace de descarga:</strong> <a href="https://drive.google.com/file/d/1GDI4Ytt3EpJrDkK5IxHCEDzMVCPqfY4Q/view?usp=sharing">https://drive.google.com/file/d/1GDI4Ytt3EpJrDkK5IxHCEDzMVCPqfY4Q/view?usp=sharing</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778322023750-bdo2cb6iv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría: </strong>Nuria Campano Estrada</p>\n<p><strong>Descripción:</strong> La Situación de Aprendizaje “Compañeros Viajeros: diseñando nuestro propio viaje”, dirigida al alumnado de 5º de Educación Primaria, integra las áreas de Conocimiento del Medio, Lengua Castellana y Literatura y Matemáticas. Su objetivo principal es desarrollar la competencia digital, la autonomía y el trabajo cooperativo a través de la planificación de un viaje, favoreciendo la búsqueda, selección y organización responsable de la información en entornos digitales.</p>\n<p><strong>Licencia de uso:</strong> Creative Commons Reconocimiento - Compartir Igual 4.0 (CC BY-SA 4.0).</p>\n<p><strong title=\"\">Enlace de descarga:</strong> <a href=\"https://drive.google.com/file/d/1GDI4Ytt3EpJrDkK5IxHCEDzMVCPqfY4Q/view?usp=sharing\">https://drive.google.com/file/d/1GDI4Ytt3EpJrDkK5IxHCEDzMVCPqfY4Q/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
